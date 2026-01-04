@@ -20,3 +20,8 @@ if user_input:
 for q, a in st.session_state.history:
     st.chat_message("user").write(q)
     st.chat_message("assistant").write(a)
+
+
+
+
+    How to run : streamlit run frontend/app.py
